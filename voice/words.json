@@ -1,0 +1,1007 @@
+[
+ {
+  "word": "Somewhere",
+  "start": 0.0,
+  "end": 0.438
+ },
+ {
+  "word": "off",
+  "start": 0.478,
+  "end": 0.653
+ },
+ {
+  "word": "a",
+  "start": 0.693,
+  "end": 0.781
+ },
+ {
+  "word": "Georgia",
+  "start": 0.821,
+  "end": 1.171
+ },
+ {
+  "word": "beach,",
+  "start": 1.211,
+  "end": 1.518
+ },
+ {
+  "word": "a",
+  "start": 1.558,
+  "end": 1.646
+ },
+ {
+  "word": "hydrogen",
+  "start": 1.686,
+  "end": 2.08
+ },
+ {
+  "word": "bomb",
+  "start": 2.12,
+  "end": 2.339
+ },
+ {
+  "word": "is",
+  "start": 2.379,
+  "end": 2.51
+ },
+ {
+  "word": "still",
+  "start": 2.55,
+  "end": 2.813
+ },
+ {
+  "word": "missing.",
+  "start": 2.853,
+  "end": 3.247
+ },
+ {
+  "word": "America",
+  "start": 3.247,
+  "end": 3.602
+ },
+ {
+  "word": "lost",
+  "start": 3.642,
+  "end": 3.864
+ },
+ {
+  "word": "it",
+  "start": 3.904,
+  "end": 4.037
+ },
+ {
+  "word": "in",
+  "start": 4.077,
+  "end": 4.209
+ },
+ {
+  "word": "nineteen",
+  "start": 4.249,
+  "end": 4.648
+ },
+ {
+  "word": "fifty-eight,",
+  "start": 4.688,
+  "end": 5.264
+ },
+ {
+  "word": "and",
+  "start": 5.304,
+  "end": 5.482
+ },
+ {
+  "word": "nobody",
+  "start": 5.522,
+  "end": 5.832
+ },
+ {
+  "word": "has",
+  "start": 5.872,
+  "end": 6.049
+ },
+ {
+  "word": "found",
+  "start": 6.089,
+  "end": 6.355
+ },
+ {
+  "word": "it",
+  "start": 6.395,
+  "end": 6.528
+ },
+ {
+  "word": "since.",
+  "start": 6.568,
+  "end": 6.878
+ },
+ {
+  "word": "February",
+  "start": 6.878,
+  "end": 7.209
+ },
+ {
+  "word": "fifth,",
+  "start": 7.249,
+  "end": 7.506
+ },
+ {
+  "word": "two",
+  "start": 7.546,
+  "end": 7.693
+ },
+ {
+  "word": "in",
+  "start": 7.733,
+  "end": 7.843
+ },
+ {
+  "word": "the",
+  "start": 7.883,
+  "end": 8.03
+ },
+ {
+  "word": "morning.",
+  "start": 8.07,
+  "end": 8.4
+ },
+ {
+  "word": "A",
+  "start": 8.4,
+  "end": 8.493
+ },
+ {
+  "word": "B-47",
+  "start": 8.533,
+  "end": 8.766
+ },
+ {
+  "word": "bomber",
+  "start": 8.806,
+  "end": 9.131
+ },
+ {
+  "word": "was",
+  "start": 9.171,
+  "end": 9.357
+ },
+ {
+  "word": "flying",
+  "start": 9.397,
+  "end": 9.723
+ },
+ {
+  "word": "a",
+  "start": 9.763,
+  "end": 9.856
+ },
+ {
+  "word": "practice",
+  "start": 9.896,
+  "end": 10.315
+ },
+ {
+  "word": "mission",
+  "start": 10.355,
+  "end": 10.727
+ },
+ {
+  "word": "over",
+  "start": 10.767,
+  "end": 10.999
+ },
+ {
+  "word": "the",
+  "start": 11.039,
+  "end": 11.225
+ },
+ {
+  "word": "Atlantic,",
+  "start": 11.265,
+  "end": 11.73
+ },
+ {
+  "word": "carrying",
+  "start": 11.77,
+  "end": 12.189
+ },
+ {
+  "word": "a",
+  "start": 12.229,
+  "end": 12.322
+ },
+ {
+  "word": "Mark",
+  "start": 12.362,
+  "end": 12.594
+ },
+ {
+  "word": "Fifteen",
+  "start": 12.634,
+  "end": 13.006
+ },
+ {
+  "word": "hydrogen",
+  "start": 13.046,
+  "end": 13.465
+ },
+ {
+  "word": "bomb.",
+  "start": 13.505,
+  "end": 13.784
+ },
+ {
+  "word": "Then",
+  "start": 13.784,
+  "end": 14.013
+ },
+ {
+  "word": "a",
+  "start": 14.053,
+  "end": 14.145
+ },
+ {
+  "word": "fighter",
+  "start": 14.185,
+  "end": 14.552
+ },
+ {
+  "word": "jet",
+  "start": 14.592,
+  "end": 14.776
+ },
+ {
+  "word": "slammed",
+  "start": 14.816,
+  "end": 15.183
+ },
+ {
+  "word": "into",
+  "start": 15.223,
+  "end": 15.452
+ },
+ {
+  "word": "its",
+  "start": 15.492,
+  "end": 15.675
+ },
+ {
+  "word": "wing.",
+  "start": 15.715,
+  "end": 15.991
+ },
+ {
+  "word": "The",
+  "start": 15.991,
+  "end": 16.147
+ },
+ {
+  "word": "fighter",
+  "start": 16.187,
+  "end": 16.5
+ },
+ {
+  "word": "pilot",
+  "start": 16.54,
+  "end": 16.775
+ },
+ {
+  "word": "parachuted",
+  "start": 16.815,
+  "end": 17.245
+ },
+ {
+  "word": "to",
+  "start": 17.285,
+  "end": 17.403
+ },
+ {
+  "word": "safety,",
+  "start": 17.443,
+  "end": 17.756
+ },
+ {
+  "word": "but",
+  "start": 17.796,
+  "end": 17.952
+ },
+ {
+  "word": "the",
+  "start": 17.992,
+  "end": 18.149
+ },
+ {
+  "word": "bomber",
+  "start": 18.189,
+  "end": 18.463
+ },
+ {
+  "word": "plunged",
+  "start": 18.503,
+  "end": 18.816
+ },
+ {
+  "word": "eighteen",
+  "start": 18.856,
+  "end": 19.208
+ },
+ {
+  "word": "thousand",
+  "start": 19.248,
+  "end": 19.6
+ },
+ {
+  "word": "feet",
+  "start": 19.64,
+  "end": 19.835
+ },
+ {
+  "word": "before",
+  "start": 19.875,
+  "end": 20.149
+ },
+ {
+  "word": "its",
+  "start": 20.189,
+  "end": 20.346
+ },
+ {
+  "word": "pilot",
+  "start": 20.386,
+  "end": 20.621
+ },
+ {
+  "word": "wrestled",
+  "start": 20.661,
+  "end": 21.013
+ },
+ {
+  "word": "it",
+  "start": 21.053,
+  "end": 21.17
+ },
+ {
+  "word": "level.",
+  "start": 21.21,
+  "end": 21.484
+ },
+ {
+  "word": "The",
+  "start": 21.484,
+  "end": 21.643
+ },
+ {
+  "word": "damaged",
+  "start": 21.683,
+  "end": 22.001
+ },
+ {
+  "word": "plane",
+  "start": 22.041,
+  "end": 22.279
+ },
+ {
+  "word": "could",
+  "start": 22.319,
+  "end": 22.558
+ },
+ {
+  "word": "not",
+  "start": 22.598,
+  "end": 22.757
+ },
+ {
+  "word": "land",
+  "start": 22.797,
+  "end": 22.995
+ },
+ {
+  "word": "safely",
+  "start": 23.035,
+  "end": 23.314
+ },
+ {
+  "word": "with",
+  "start": 23.354,
+  "end": 23.552
+ },
+ {
+  "word": "the",
+  "start": 23.592,
+  "end": 23.751
+ },
+ {
+  "word": "bomb",
+  "start": 23.791,
+  "end": 23.99
+ },
+ {
+  "word": "aboard.",
+  "start": 24.03,
+  "end": 24.348
+ },
+ {
+  "word": "So,",
+  "start": 24.348,
+  "end": 24.528
+ },
+ {
+  "word": "from",
+  "start": 24.568,
+  "end": 24.792
+ },
+ {
+  "word": "seven",
+  "start": 24.832,
+  "end": 25.101
+ },
+ {
+  "word": "thousand",
+  "start": 25.141,
+  "end": 25.545
+ },
+ {
+  "word": "two",
+  "start": 25.585,
+  "end": 25.765
+ },
+ {
+  "word": "hundred",
+  "start": 25.805,
+  "end": 26.164
+ },
+ {
+  "word": "feet,",
+  "start": 26.204,
+  "end": 26.473
+ },
+ {
+  "word": "the",
+  "start": 26.513,
+  "end": 26.693
+ },
+ {
+  "word": "crew",
+  "start": 26.733,
+  "end": 26.957
+ },
+ {
+  "word": "let",
+  "start": 26.997,
+  "end": 27.177
+ },
+ {
+  "word": "it",
+  "start": 27.217,
+  "end": 27.352
+ },
+ {
+  "word": "go",
+  "start": 27.392,
+  "end": 27.526
+ },
+ {
+  "word": "into",
+  "start": 27.566,
+  "end": 27.791
+ },
+ {
+  "word": "Wassaw",
+  "start": 27.831,
+  "end": 28.145
+ },
+ {
+  "word": "Sound.",
+  "start": 28.185,
+  "end": 28.499
+ },
+ {
+  "word": "Luckily,",
+  "start": 28.499,
+  "end": 29.015
+ },
+ {
+  "word": "it",
+  "start": 29.055,
+  "end": 29.227
+ },
+ {
+  "word": "did",
+  "start": 29.267,
+  "end": 29.497
+ },
+ {
+  "word": "not",
+  "start": 29.537,
+  "end": 29.766
+ },
+ {
+  "word": "explode.",
+  "start": 29.806,
+  "end": 30.322
+ },
+ {
+  "word": "Unluckily,",
+  "start": 30.322,
+  "end": 30.972
+ },
+ {
+  "word": "it",
+  "start": 31.012,
+  "end": 31.189
+ },
+ {
+  "word": "also",
+  "start": 31.229,
+  "end": 31.524
+ },
+ {
+  "word": "did",
+  "start": 31.564,
+  "end": 31.8
+ },
+ {
+  "word": "not",
+  "start": 31.84,
+  "end": 32.076
+ },
+ {
+  "word": "float.",
+  "start": 32.116,
+  "end": 32.529
+ },
+ {
+  "word": "It",
+  "start": 32.529,
+  "end": 32.652
+ },
+ {
+  "word": "was",
+  "start": 32.692,
+  "end": 32.857
+ },
+ {
+  "word": "twelve",
+  "start": 32.897,
+  "end": 33.184
+ },
+ {
+  "word": "feet",
+  "start": 33.224,
+  "end": 33.43
+ },
+ {
+  "word": "long",
+  "start": 33.47,
+  "end": 33.675
+ },
+ {
+  "word": "and",
+  "start": 33.715,
+  "end": 33.879
+ },
+ {
+  "word": "weighed",
+  "start": 33.919,
+  "end": 34.248
+ },
+ {
+  "word": "seven",
+  "start": 34.288,
+  "end": 34.535
+ },
+ {
+  "word": "thousand",
+  "start": 34.575,
+  "end": 34.944
+ },
+ {
+  "word": "six",
+  "start": 34.984,
+  "end": 35.149
+ },
+ {
+  "word": "hundred",
+  "start": 35.189,
+  "end": 35.517
+ },
+ {
+  "word": "pounds.",
+  "start": 35.557,
+  "end": 35.886
+ },
+ {
+  "word": "Like",
+  "start": 35.886,
+  "end": 36.132
+ },
+ {
+  "word": "dropped",
+  "start": 36.172,
+  "end": 36.565
+ },
+ {
+  "word": "keys",
+  "start": 36.605,
+  "end": 36.851
+ },
+ {
+  "word": "in",
+  "start": 36.891,
+  "end": 37.038
+ },
+ {
+  "word": "a",
+  "start": 37.078,
+  "end": 37.176
+ },
+ {
+  "word": "muddy",
+  "start": 37.216,
+  "end": 37.511
+ },
+ {
+  "word": "pond,",
+  "start": 37.551,
+  "end": 37.846
+ },
+ {
+  "word": "it",
+  "start": 37.886,
+  "end": 38.033
+ },
+ {
+  "word": "sank",
+  "start": 38.073,
+  "end": 38.319
+ },
+ {
+  "word": "nose-first",
+  "start": 38.359,
+  "end": 38.9
+ },
+ {
+  "word": "into",
+  "start": 38.94,
+  "end": 39.185
+ },
+ {
+  "word": "the",
+  "start": 39.225,
+  "end": 39.422
+ },
+ {
+  "word": "silt",
+  "start": 39.462,
+  "end": 39.708
+ },
+ {
+  "word": "and",
+  "start": 39.748,
+  "end": 39.944
+ },
+ {
+  "word": "vanished.",
+  "start": 39.984,
+  "end": 40.476
+ },
+ {
+  "word": "Divers,",
+  "start": 40.476,
+  "end": 40.846
+ },
+ {
+  "word": "sonar",
+  "start": 40.886,
+  "end": 41.164
+ },
+ {
+  "word": "boats",
+  "start": 41.204,
+  "end": 41.482
+ },
+ {
+  "word": "and",
+  "start": 41.522,
+  "end": 41.708
+ },
+ {
+  "word": "even",
+  "start": 41.748,
+  "end": 41.979
+ },
+ {
+  "word": "a",
+  "start": 42.019,
+  "end": 42.112
+ },
+ {
+  "word": "blimp",
+  "start": 42.152,
+  "end": 42.43
+ },
+ {
+  "word": "searched",
+  "start": 42.47,
+  "end": 42.887
+ },
+ {
+  "word": "for",
+  "start": 42.927,
+  "end": 43.112
+ },
+ {
+  "word": "weeks.",
+  "start": 43.152,
+  "end": 43.476
+ },
+ {
+  "word": "They",
+  "start": 43.476,
+  "end": 43.803
+ },
+ {
+  "word": "found",
+  "start": 43.843,
+  "end": 44.234
+ },
+ {
+  "word": "nothing.",
+  "start": 44.274,
+  "end": 44.861
+ },
+ {
+  "word": "The",
+  "start": 44.861,
+  "end": 45.047
+ },
+ {
+  "word": "Air",
+  "start": 45.087,
+  "end": 45.272
+ },
+ {
+  "word": "Force",
+  "start": 45.312,
+  "end": 45.59
+ },
+ {
+  "word": "declared",
+  "start": 45.63,
+  "end": 46.047
+ },
+ {
+  "word": "it",
+  "start": 46.087,
+  "end": 46.226
+ },
+ {
+  "word": "irretrievably",
+  "start": 46.266,
+  "end": 46.914
+ },
+ {
+  "word": "lost.",
+  "start": 46.954,
+  "end": 47.232
+ },
+ {
+  "word": "The",
+  "start": 47.232,
+  "end": 47.374
+ },
+ {
+  "word": "Air",
+  "start": 47.414,
+  "end": 47.555
+ },
+ {
+  "word": "Force",
+  "start": 47.595,
+  "end": 47.807
+ },
+ {
+  "word": "says",
+  "start": 47.847,
+  "end": 48.024
+ },
+ {
+  "word": "its",
+  "start": 48.064,
+  "end": 48.206
+ },
+ {
+  "word": "nuclear",
+  "start": 48.246,
+  "end": 48.529
+ },
+ {
+  "word": "capsule",
+  "start": 48.569,
+  "end": 48.852
+ },
+ {
+  "word": "was",
+  "start": 48.892,
+  "end": 49.033
+ },
+ {
+  "word": "never",
+  "start": 49.073,
+  "end": 49.285
+ },
+ {
+  "word": "inside,",
+  "start": 49.325,
+  "end": 49.608
+ },
+ {
+  "word": "though",
+  "start": 49.648,
+  "end": 49.896
+ },
+ {
+  "word": "it",
+  "start": 49.936,
+  "end": 50.042
+ },
+ {
+  "word": "still",
+  "start": 50.082,
+  "end": 50.294
+ },
+ {
+  "word": "holds",
+  "start": 50.334,
+  "end": 50.546
+ },
+ {
+  "word": "four",
+  "start": 50.586,
+  "end": 50.763
+ },
+ {
+  "word": "hundred",
+  "start": 50.803,
+  "end": 51.086
+ },
+ {
+  "word": "pounds",
+  "start": 51.126,
+  "end": 51.374
+ },
+ {
+  "word": "of",
+  "start": 51.414,
+  "end": 51.52
+ },
+ {
+  "word": "ordinary",
+  "start": 51.56,
+  "end": 51.878
+ },
+ {
+  "word": "explosives.",
+  "start": 51.918,
+  "end": 52.342
+ },
+ {
+  "word": "So",
+  "start": 52.342,
+  "end": 52.468
+ },
+ {
+  "word": "families",
+  "start": 52.508,
+  "end": 52.885
+ },
+ {
+  "word": "still",
+  "start": 52.925,
+  "end": 53.177
+ },
+ {
+  "word": "swim",
+  "start": 53.217,
+  "end": 53.426
+ },
+ {
+  "word": "and",
+  "start": 53.466,
+  "end": 53.634
+ },
+ {
+  "word": "fish",
+  "start": 53.674,
+  "end": 53.884
+ },
+ {
+  "word": "above",
+  "start": 53.924,
+  "end": 54.175
+ },
+ {
+  "word": "Wassaw",
+  "start": 54.215,
+  "end": 54.509
+ },
+ {
+  "word": "Sound",
+  "start": 54.549,
+  "end": 54.8
+ },
+ {
+  "word": "today,",
+  "start": 54.84,
+  "end": 55.134
+ },
+ {
+  "word": "over",
+  "start": 55.174,
+  "end": 55.383
+ },
+ {
+  "word": "America's",
+  "start": 55.423,
+  "end": 55.842
+ },
+ {
+  "word": "most",
+  "start": 55.882,
+  "end": 56.092
+ },
+ {
+  "word": "famous",
+  "start": 56.132,
+  "end": 56.425
+ },
+ {
+  "word": "lost",
+  "start": 56.465,
+  "end": 56.675
+ },
+ {
+  "word": "luggage:",
+  "start": 56.715,
+  "end": 57.092
+ },
+ {
+  "word": "a",
+  "start": 57.132,
+  "end": 57.216
+ },
+ {
+  "word": "hydrogen",
+  "start": 57.256,
+  "end": 57.633
+ },
+ {
+  "word": "bomb,",
+  "start": 57.673,
+  "end": 57.925
+ },
+ {
+  "word": "sleeping",
+  "start": 57.965,
+  "end": 58.342
+ },
+ {
+  "word": "somewhere",
+  "start": 58.382,
+  "end": 58.801
+ },
+ {
+  "word": "in",
+  "start": 58.841,
+  "end": 58.967
+ },
+ {
+  "word": "the",
+  "start": 59.007,
+  "end": 59.175
+ },
+ {
+  "word": "mud.",
+  "start": 59.215,
+  "end": 59.424
+ }
+]

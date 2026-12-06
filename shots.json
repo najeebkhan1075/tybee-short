@@ -1,0 +1,61 @@
+{
+ "duration_s": 59.424,
+ "flash": [
+  206,
+  210
+ ],
+ "fps": 30,
+ "note": "Boundaries timed 2026-12-06 to voice/words.json sentence starts. 1 hook golden beach today, 2 setting B-47 over Atlantic, 3 collision+parachute+plunge, 4 release+splash Wassaw Sound, 5 deadpan sinking underwater, 6 keys in muddy pond analogy golden, 7 search boats/divers/blimp, 8 found nothing declared lost, 9 capsule/explosives bomb in silt, 10 callback golden beach families swim/fish.",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 206
+  },
+  {
+   "id": 2,
+   "a": 206,
+   "b": 414
+  },
+  {
+   "id": 3,
+   "a": 414,
+   "b": 645
+  },
+  {
+   "id": 4,
+   "a": 645,
+   "b": 855
+  },
+  {
+   "id": 5,
+   "a": 855,
+   "b": 976
+  },
+  {
+   "id": 6,
+   "a": 976,
+   "b": 1214
+  },
+  {
+   "id": 7,
+   "a": 1214,
+   "b": 1346
+  },
+  {
+   "id": 8,
+   "a": 1346,
+   "b": 1417
+  },
+  {
+   "id": 9,
+   "a": 1417,
+   "b": 1570
+  },
+  {
+   "id": 10,
+   "a": 1570,
+   "b": 1783
+  }
+ ]
+}

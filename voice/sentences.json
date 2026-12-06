@@ -1,0 +1,126 @@
+{
+ "full_duration": 59.424208,
+ "sentence_sum_raw": 64.285376,
+ "scale": 0.9243814331894085,
+ "sentences": [
+  {
+   "sentence": "Somewhere off a Georgia beach, a hydrogen bomb is still missing.",
+   "start": 0.0,
+   "end": 3.247,
+   "duration": 3.247,
+   "words": 11
+  },
+  {
+   "sentence": "America lost it in nineteen fifty-eight, and nobody has found it since.",
+   "start": 3.247,
+   "end": 6.878,
+   "duration": 3.631,
+   "words": 12
+  },
+  {
+   "sentence": "February fifth, two in the morning.",
+   "start": 6.878,
+   "end": 8.4,
+   "duration": 1.522,
+   "words": 6
+  },
+  {
+   "sentence": "A B-47 bomber was flying a practice mission over the Atlantic, carrying a Mark Fifteen hydrogen bomb.",
+   "start": 8.4,
+   "end": 13.784,
+   "duration": 5.384,
+   "words": 17
+  },
+  {
+   "sentence": "Then a fighter jet slammed into its wing.",
+   "start": 13.784,
+   "end": 15.991,
+   "duration": 2.207,
+   "words": 8
+  },
+  {
+   "sentence": "The fighter pilot parachuted to safety, but the bomber plunged eighteen thousand feet before its pilot wrestled it level.",
+   "start": 15.991,
+   "end": 21.484,
+   "duration": 5.493,
+   "words": 19
+  },
+  {
+   "sentence": "The damaged plane could not land safely with the bomb aboard.",
+   "start": 21.484,
+   "end": 24.348,
+   "duration": 2.864,
+   "words": 11
+  },
+  {
+   "sentence": "So, from seven thousand two hundred feet, the crew let it go into Wassaw Sound.",
+   "start": 24.348,
+   "end": 28.499,
+   "duration": 4.151,
+   "words": 15
+  },
+  {
+   "sentence": "Luckily, it did not explode.",
+   "start": 28.499,
+   "end": 30.322,
+   "duration": 1.823,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, it also did not float.",
+   "start": 30.322,
+   "end": 32.529,
+   "duration": 2.207,
+   "words": 6
+  },
+  {
+   "sentence": "It was twelve feet long and weighed seven thousand six hundred pounds.",
+   "start": 32.529,
+   "end": 35.886,
+   "duration": 3.357,
+   "words": 12
+  },
+  {
+   "sentence": "Like dropped keys in a muddy pond, it sank nose-first into the silt and vanished.",
+   "start": 35.886,
+   "end": 40.476,
+   "duration": 4.589,
+   "words": 15
+  },
+  {
+   "sentence": "Divers, sonar boats and even a blimp searched for weeks.",
+   "start": 40.476,
+   "end": 43.476,
+   "duration": 3.001,
+   "words": 10
+  },
+  {
+   "sentence": "They found nothing.",
+   "start": 43.476,
+   "end": 44.861,
+   "duration": 1.385,
+   "words": 3
+  },
+  {
+   "sentence": "The Air Force declared it irretrievably lost.",
+   "start": 44.861,
+   "end": 47.232,
+   "duration": 2.371,
+   "words": 7
+  },
+  {
+   "sentence": "The Air Force says its nuclear capsule was never inside, though it still holds four hundred pounds of ordinary explosives.",
+   "start": 47.232,
+   "end": 52.342,
+   "duration": 5.11,
+   "words": 20
+  },
+  {
+   "sentence": "So families still swim and fish above Wassaw Sound today, over America's most famous lost luggage: a hydrogen bomb, sleeping somewhere in the mud.",
+   "start": 52.342,
+   "end": 59.424,
+   "duration": 7.082,
+   "words": 24
+  }
+ ]
+}
